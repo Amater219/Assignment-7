@@ -1,0 +1,27 @@
+n = int(input())
+
+d = {}
+
+for i in range(n):
+    line = input().split(maxsplit=1)
+
+    key = line[0]
+
+    if len(line) == 1:
+        value = ''
+    elif line[1] == 'NONE':
+        value = None
+    else:
+        value = line[1]
+
+    d[key] = value
+
+print(d)
+
+new_d = {}
+
+for key in d:
+    if d[key] is not None and d[key] != '':
+        new_d[key] = d[key]
+
+print(new_d)
