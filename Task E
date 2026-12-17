@@ -1,0 +1,21 @@
+a, b = input().split()
+
+d1 = {}
+d2 = {}
+
+for char in a:
+    if char in d1:
+        d1[char] += 1
+    else:
+        d1[char] = 1
+
+for char in b:
+    if char in d2:
+        d2[char] += 1
+    else:
+        d2[char] = 1
+
+if d1 == d2:
+    print("Anagram")
+else:
+    print("Not Anagram")
