@@ -1,0 +1,13 @@
+d = {}
+
+for i in range(4):
+    name, score = input().split()
+    d[name] = int(score)
+
+print(d)
+
+for name in d:
+    if d[name] >= 60:
+        print(name + ": Pass")
+    else:
+        print(name + ": Fail")
