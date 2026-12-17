@@ -1,0 +1,17 @@
+s = input()
+
+d = {
+    'vowels': 0,
+    'consonants': 0
+}
+
+vowels = 'aeiou'
+
+for char in s:
+    if char.isalpha():
+        if char in vowels:
+            d['vowels'] += 1
+        else:
+            d['consonants'] += 1
+
+print(d)
